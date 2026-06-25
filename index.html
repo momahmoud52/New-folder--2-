@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
+  <meta name="theme-color" content="#0b5bd3" />
+  <meta name="description" content="موقع ذكريات رومانسي تفاعلي مصمم باسم بسنت." />
+  <title>بسنت | صندوق الذكريات</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<main>
+
+  <!-- ═══════════════════════════════ Hero ═══════════════════════════════ -->
+  <section class="hero">
+    <div class="ambient-hearts" aria-hidden="true"></div>
+
+    <nav class="topbar" aria-label="روابط الصفحة">
+      <a href="#timeline">الذكريات</a>
+      <a href="#letters">رسائل</a>
+      <a href="#treasure">الصندوق</a>
+    </nav>
+
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">متحف صغير لكل ما لا ينسى</p>
+        <h1>بسنت</h1>
+        <p class="hero-poem">
+          هذا المكان ليس صفحة فقط، بل نافذة زرقاء تجمع الضحكات، الرسائل، المواعيد، وكل لحظة قالت
+          للقلب: هنا بيتك.
+        </p>
+        <div class="hero-actions">
+          <a href="#timeline">ابدئي الرحلة</a>
+          <a href="#treasure" class="ghost-action">صندوق الكنز</a>
+        </div>
+      </div>
+
+      <div class="memory-orb" aria-label="مشهد حب ثلاثي الأبعاد">
+        <div class="orb-core">
+          <div class="portrait-glow"></div>
+          <strong>Basant</strong>
+          <span>our blue universe</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ Heart Canvas ════════════════════════════ -->
+  <section class="heart-section">
+    <div>
+      <div class="section-kicker">نبض تفاعلي</div>
+      <h2>قلب يتشكل باسمها</h2>
+      <p class="section-copy">
+        مشهد جزيئات متحرك يكوّن القلب حول اسم بسنت، ليبقى الجزء الأول الذي يخطف النظر على
+        الهاتف.
+      </p>
+    </div>
+    <div class="heart-stage" aria-label="قلب مضيء يتكون من نجوم باسم بسنت">
+      <canvas id="heart-canvas"></canvas>
+      <div class="heart-caption">قلب يتشكّل من كل لحظة جميلة</div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ Timeline ════════════════════════════════ -->
+  <section class="timeline-section" id="timeline">
+    <div class="section-kicker">تايم لاين</div>
+    <h2>خط الذكريات</h2>
+    <!-- Populated by script.js — edit the memories array there -->
+    <div class="timeline" id="timeline-list"></div>
+  </section>
+
+  <!-- ═══════════════════════════ Letters ═════════════════════════════════ -->
+  <section class="letters-section" id="letters">
+    <div class="section-kicker">غزل ورسائل</div>
+    <h2>كلمات تُحفظ للقلب</h2>
+    <!-- Populated by script.js — edit the loveNotes array there -->
+    <div class="letters-grid" id="letters-grid"></div>
+  </section>
+
+  <!-- ═══════════════════════════ Treasure Box ════════════════════════════ -->
+  <section class="treasure-section" id="treasure">
+    <div class="section-kicker">صندوق الكنز</div>
+    <h2>رسالة مخفية لا تُفتح إلا بكلمة السر</h2>
+    <p class="section-copy">
+      غيّر كلمة السر من أعلى ملف <span>script.js</span>، ثم ضع هنا رسالتك الأعمق.
+      كلمة التجربة الآن هي <span>basant</span>.
+    </p>
+
+    <div class="treasure-shell" id="treasure-shell">
+      <!-- Chest visual -->
+      <div class="chest-wrap" aria-hidden="true">
+        <div class="chest-lid">
+          <div class="lid-shine"></div>
+        </div>
+        <div class="chest-body">
+          <div class="lock-gem"></div>
+          <div class="chest-band left"></div>
+          <div class="chest-band right"></div>
+        </div>
+        <div class="treasure-light"></div>
+      </div>
+
+      <!-- Password form -->
+      <form class="unlock-panel" id="unlock-form" novalidate>
+        <label for="treasure-password">كلمة السر</label>
+        <div class="password-row">
+          <input
+            id="treasure-password"
+            type="password"
+            placeholder="اكتب كلمة السر"
+            autocomplete="off"
+          />
+          <button type="submit">افتحي</button>
+        </div>
+        <p class="form-error" id="form-error" hidden></p>
+      </form>
+
+      <!-- Secret letter (revealed on correct password) -->
+      <div class="secret-letter" id="secret-letter" aria-live="polite">
+        <p>الرسالة تنتظر المفتاح الصحيح.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>صُنع بحب لبسنت، وكل كلمة هنا قابلة للتعديل لتصبح ذكرياتكما الحقيقية.</p>
+  </footer>
+
+</main>
+<script src="script.js"></script>
+</body>
+</html>
